@@ -1,0 +1,22 @@
+{
+  "name": "Solo Cose Belle — Miele e Olio Extravergine di Puglia",
+  "short_name": "Solo Cose Belle",
+  "description": "Piccola produzione artigianale di miele italiano 100% naturale, polline e olio extravergine d'oliva a Ginosa (TA), Puglia.",
+  "lang": "it",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffcf1",
+  "theme_color": "#1d261b",
+  "icons": [
+    {
+      "src": "assets/images/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
